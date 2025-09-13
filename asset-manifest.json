@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Memory-game/static/css/main.1d13511b.css",
+    "main.js": "/Memory-game/static/js/main.269ccd1f.js",
+    "static/js/453.8d328d39.chunk.js": "/Memory-game/static/js/453.8d328d39.chunk.js",
+    "index.html": "/Memory-game/index.html",
+    "main.1d13511b.css.map": "/Memory-game/static/css/main.1d13511b.css.map",
+    "main.269ccd1f.js.map": "/Memory-game/static/js/main.269ccd1f.js.map",
+    "453.8d328d39.chunk.js.map": "/Memory-game/static/js/453.8d328d39.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1d13511b.css",
+    "static/js/main.269ccd1f.js"
+  ]
+}
