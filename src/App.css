@@ -1,6 +1,14 @@
 .App {
   text-align: center;
 }
+body{
+ background: linear-gradient(135deg, #a563e2, #3636e8, #002b36);;
+  min-height: 100vh;
+  color: black;
+}
+.card{
+  background-color: linear-gradient(135deg ,#61dafb , #d6cf06);
+}
 
 .App-logo {
   height: 40vmin;
@@ -35,4 +43,47 @@
   to {
     transform: rotate(360deg);
   }
+}
+.memory-card {
+  perspective: 1000px; /* for 3D effect */
+  cursor: pointer;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 120px;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.memory-card.flipped .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden; /* hides backside */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: bold;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Hidden side */
+.card-front {
+  background: linear-gradient(135deg, #ffffff, #282c34);
+  color: white;
+}
+
+/* Visible side */
+.card-back {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  transform: rotateY(180deg);
 }
